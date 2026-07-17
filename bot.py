@@ -31,7 +31,7 @@ GROUP_LINK = "https://t.me/+y00sDNEkFbtiZjc1"
 CREDIT = "@xoxhunterxd"
 
 # Database simulation
-DB_FILE = "db.json"
+DB_FILE = "/data/db.json" if os.path.exists("/data") else "db.json"
 
 def load_db():
     if os.path.exists(DB_FILE):
